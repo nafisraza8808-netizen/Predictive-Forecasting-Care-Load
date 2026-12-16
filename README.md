@@ -86,6 +86,6 @@ See `HHS_12_Week_Forecast.csv` for the forecast output.
 - `HHS_12_Week_Forecast.csv` — 12-week forecast output.
 
 ## Author
-**Nafis Raza**
+**Mohammad Nafees**
 
 Data Analytics | Python | SQL | Power BI | Time-Series Forecasting
