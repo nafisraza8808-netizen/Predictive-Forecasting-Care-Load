@@ -8,6 +8,16 @@ The repository contains two forecasting studies designed to support short-term o
 
 ---
 
+## Live Interactive Dashboard
+
+Explore the deployed Streamlit dashboard:
+
+**[Open HHS Care Load & Discharge Demand Forecasting Dashboard](https://predictive-forecasting-care-load-gvfkjsnkfzafn3jkpymcgg.streamlit.app/)**
+
+The dashboard displays the 12-week care-load and discharge forecasts, model evaluation metrics, and key analytical insights. It uses saved forecast outputs and is not connected to a live HHS data feed.
+
+---
+
 ## Project Overview
 
 This project focuses on two operational forecasting problems:
@@ -112,6 +122,8 @@ A 12-week recursive forecast was generated using the 4-week moving average model
 - Matplotlib
 - Statsmodels
 - Scikit-learn
+- Streamlit
+- Plotly
 - Google Colab
 - GitHub
 
@@ -126,6 +138,8 @@ Predictive-Forecasting-Care-Load/
 ├── HHS_Discharge_Demand_Forecasting.ipynb
 ├── HHS_12_Week_Discharge_Forecast.csv
 │
+├── app.py
+├── requirements.txt
 └── README.md
 ```
 
