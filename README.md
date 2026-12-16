@@ -85,6 +85,50 @@ See `HHS_12_Week_Forecast.csv` for the forecast output.
 - `HHS_Care_Load_Forecasting.ipynb` — Complete analysis and forecasting workflow.
 - `HHS_12_Week_Forecast.csv` — 12-week forecast output.
 
+## Project 2: HHS Discharge Demand Forecasting
+
+### Project Overview
+Analyzed historical HHS discharge activity and developed a 12-week forecasting model to understand short-term discharge patterns and support operational planning.
+
+### Key Analysis
+- Data cleaning and preprocessing
+- Weekly discharge trend analysis
+- Year-wise and month-wise comparisons
+- ADF stationarity testing
+- First-order differencing
+- Time-based 80/20 train-test split
+- Forecasting model comparison
+- 12-week future discharge forecasting
+
+### Models Evaluated
+- Naive Forecast
+- 4-Week Moving Average
+- ARIMA (1,1,1)
+- Damped Holt Exponential Smoothing
+
+### Best Model Performance
+
+| Metric | 4-Week Moving Average |
+|---|---:|
+| MAE | 3.09 |
+| RMSE | 4.51 |
+| MAPE | 21.58% |
+
+### Forecast Period
+December 28, 2025 – March 15, 2026
+
+### Key Finding
+The 4-Week Moving Average achieved the lowest test error among the four evaluated models.
+
+### Files
+- `HHS_Discharge_Demand_Forecasting.ipynb`
+- `HHS_12_Week_Discharge_Forecast.csv`
+
+### Tools & Technologies
+Python, Pandas, NumPy, Matplotlib, Statsmodels, Scikit-learn, Google Colab.
+
+**Note:** Forecasts are based on historical data ending December 21, 2025. They are model estimates, not live operational data.
+
 ## Author
 **Mohammad Nafees**
 
